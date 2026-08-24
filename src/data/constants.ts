@@ -28,9 +28,14 @@ export const owner = {
       category: "Blog",
       socials: [
         {
-          name: "X (Twitter)",
+          name: "X/Twitter (sfw-ish)",
           icon: XLogo,
           link: "https://x.com/mare_stare",
+        },
+        {
+          name: "X/Twitter (nsfw)",
+          icon: XLogo,
+          link: "https://x.com/mare_stare_nsfw",
         },
         {
           name: "BlueSky",
